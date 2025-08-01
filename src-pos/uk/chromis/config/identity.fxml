@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="200.0" prefWidth="200.0" xmlns="http://javafx.com/javafx/19" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.chromis.config.IdentityController">
+   <children>
+      <Label fx:id="lblIdentity" alignment="CENTER" prefHeight="200.0" prefWidth="200.0" style="-fx-background-color: #000000;" text="1" textFill="WHITE">
+         <font>
+            <Font size="120.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import org.controlsfx.control.ToggleSwitch?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="728.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.chromis.config.ConfigPanelController">
+    <children>
+        <Label fx:id="lblDBEngine1" contentDisplay="RIGHT" layoutX="12.0" layoutY="12.0" prefHeight="25.0" prefWidth="173.0" text="%lbl.terminalId" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="terminalID" layoutX="188.0" layoutY="12.0" prefHeight="25.0" prefWidth="245.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <Label layoutX="12.0" layoutY="44.0" prefHeight="25.0" prefWidth="173.0" text="%lbl.posType">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <ComboBox fx:id="posType" layoutX="188.0" layoutY="44.0" prefHeight="25.0" prefWidth="245.0" />
+        <Label fx:id="lblDBName131" contentDisplay="RIGHT" layoutX="12.0" layoutY="107.0" prefHeight="25.0" prefWidth="173.0" text="%lbl.receiptPrefix" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="receiptPrefix" layoutX="188.0" layoutY="107.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="245.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <Label fx:id="ticketExample" layoutX="440.0" layoutY="107.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="72.0" style="-fx-border-width: 1 1 1 1; -fx-border-color: #a0a0a0; -fx-border-radius: 4;" text="1">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <Label layoutX="12.0" layoutY="75.0" prefHeight="25.0" prefWidth="173.0" text="%lbl.terminalLocation">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <ComboBox fx:id="terminalLocation" layoutX="188.0" layoutY="75.0" prefHeight="25.0" prefWidth="245.0" />
+        <Label layoutX="12.0" layoutY="146.0" prefHeight="25.0" prefWidth="156.0" text="%lbl.autoLogonOffEnable" visible="false">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <ToggleSwitch fx:id="enableTimer" layoutX="171.0" layoutY="151.0" prefWidth="32.0" visible="false" />
+        <Label fx:id="lblDBEngine111" alignment="CENTER_RIGHT" contentDisplay="RIGHT" layoutX="240.0" layoutY="146.0" prefHeight="25.0" prefWidth="124.0" text="%lbl.logoffTimer" textAlignment="RIGHT" visible="false">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="timeout" layoutX="368.0" layoutY="146.0" prefHeight="25.0" prefWidth="47.0" text="0" visible="false">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+    </children>
+</AnchorPane>

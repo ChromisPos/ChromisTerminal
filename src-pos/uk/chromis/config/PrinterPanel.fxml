@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="728.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.chromis.config.PrinterPanelController">
+    <children>
+        <Label fx:id="lblDBName13" contentDisplay="RIGHT" layoutX="12.0" layoutY="12.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printerReceipt" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblDBName14" contentDisplay="RIGHT" layoutX="12.0" layoutY="42.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer1" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblDBName15" contentDisplay="RIGHT" layoutX="12.0" layoutY="72.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer2" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <Label fx:id="lblDBName16" contentDisplay="RIGHT" layoutX="12.0" layoutY="162.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer5" textAlignment="RIGHT">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </Label>
+        <TextField fx:id="txtReceiptPtr" editable="false" layoutX="188.0" layoutY="12.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <TextField fx:id="txtPrinter1" editable="false" layoutX="188.0" layoutY="42.0" maxHeight="28.0" minHeight="25.0" prefHeight="28.0" prefWidth="181.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <TextField fx:id="txtPrinter2" editable="false" layoutX="188.0" layoutY="72.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <TextField fx:id="txtPrinter5" editable="false" layoutX="188.0" layoutY="162.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+            <font>
+                <Font name="Tahoma" size="15.0" />
+            </font>
+        </TextField>
+        <Button fx:id="btnReceiptPtr" layoutX="406.0" layoutY="12.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+            <font>
+                <Font name="Tahoma Bold" size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnPrinter1" layoutX="406.0" layoutY="42.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+            <font>
+                <Font name="Tahoma Bold" size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnPrinter2" layoutX="406.0" layoutY="72.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+            <font>
+                <Font name="Tahoma Bold" size="15.0" />
+            </font>
+        </Button>
+        <Button fx:id="btnPrinter5" layoutX="406.0" layoutY="162.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+            <font>
+                <Font name="Tahoma Bold" size="15.0" />
+            </font>
+        </Button>
+      <Label fx:id="lblDBName161" contentDisplay="RIGHT" layoutX="12.0" layoutY="132.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer4" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter4" editable="false" layoutX="188.0" layoutY="132.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter4" layoutX="406.0" layoutY="132.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName151" contentDisplay="RIGHT" layoutX="12.0" layoutY="102.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer3" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter3" editable="false" layoutX="188.0" layoutY="102.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter3" layoutX="406.0" layoutY="102.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName162" contentDisplay="RIGHT" layoutX="12.0" layoutY="192.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer6" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter6" editable="false" layoutX="188.0" layoutY="192.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter6" layoutX="406.0" layoutY="192.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName163" contentDisplay="RIGHT" layoutX="12.0" layoutY="223.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer7" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter7" editable="false" layoutX="188.0" layoutY="223.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter7" layoutX="406.0" layoutY="223.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName164" contentDisplay="RIGHT" layoutX="12.0" layoutY="254.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer8" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter8" editable="false" layoutX="188.0" layoutY="254.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter8" layoutX="406.0" layoutY="254.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName165" contentDisplay="RIGHT" layoutX="13.0" layoutY="285.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer9" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter9" editable="false" layoutX="188.0" layoutY="285.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter9" layoutX="406.0" layoutY="285.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblDBName1651" contentDisplay="RIGHT" layoutX="13.0" layoutY="317.0" prefHeight="25.0" prefWidth="166.0" text="%lbl.printer10" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <TextField fx:id="txtPrinter10" editable="false" layoutX="188.0" layoutY="317.0" maxHeight="28.0" minHeight="28.0" prefHeight="28.0" prefWidth="181.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnPrinter10" layoutX="406.0" layoutY="317.0" maxHeight="25.0" minHeight="25.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+    </children>
+</AnchorPane>

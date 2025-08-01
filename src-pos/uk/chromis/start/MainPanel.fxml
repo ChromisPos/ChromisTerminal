@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane fx:id="anchorPane" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="800.0" prefWidth="855.0" style="-fx-border-color: #0000FF; -fx-border-width: 2;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1">
+    <children>
+        <VBox fx:id="selectionPanel" layoutX="2.0" layoutY="33.0" maxWidth="240.0" minWidth="200.0" prefHeight="729.0" prefWidth="214.0" style="-fx-background-color: #1f80ad;" />
+      <Pane fx:id="configPane" layoutX="216.0" layoutY="34.0" prefHeight="767.0" prefWidth="638.0" />
+      <VBox fx:id="buttonPanel" layoutX="2.0" layoutY="704.0" maxHeight="120.0" minHeight="68.0" prefHeight="68.0" prefWidth="214.0" style="-fx-background-color: #1f80ad;" AnchorPane.bottomAnchor="0.0" />
+      <Label fx:id="lblTitle" layoutX="8.0" layoutY="2.0" prefHeight="25.0" prefWidth="598.0" styleClass="titleLabel" text="Label">
+         <font>
+            <Font name="Tahoma Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblVersion" alignment="CENTER_RIGHT" layoutX="597.0" layoutY="2.0" minWidth="212.0" prefHeight="25.0" prefWidth="240.0" styleClass="titleLabel" text="Label">
+         <font>
+            <Font name="Tahoma Bold" size="14.0" />
+         </font>
+      </Label>
+      <Separator fx:id="separator" layoutX="3.0" layoutY="31.0" prefHeight="2.0" prefWidth="849.0" />
+    </children>
+</AnchorPane>

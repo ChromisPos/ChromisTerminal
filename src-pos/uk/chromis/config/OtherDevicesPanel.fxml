@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+<?import org.controlsfx.control.ToggleSwitch?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="728.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="uk.chromis.config.OtherDevicesPanelController">
+   <children>
+      <Label fx:id="lblDBName1" contentDisplay="RIGHT" layoutX="12.0" layoutY="102.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.customerDisplay" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblDBName11" contentDisplay="RIGHT" layoutX="12.0" layoutY="42.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.scales" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblDBName12" contentDisplay="RIGHT" layoutX="12.0" layoutY="12.0" prefHeight="25.0" prefWidth="174.0" text="%lbl.enableWebCam" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblDBName17" contentDisplay="RIGHT" layoutX="12.0" layoutY="72.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.scanner" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <ToggleSwitch fx:id="enableWebcam" layoutX="188.0" layoutY="17.0" prefWidth="32.0" />
+      <TextField fx:id="txtDisplay" editable="false" layoutX="188.0" layoutY="102.0" prefHeight="28.0" prefWidth="212.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtScales" editable="false" layoutX="188.0" layoutY="42.0" prefHeight="28.0" prefWidth="212.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <TextField fx:id="txtScanner" editable="false" layoutX="188.0" layoutY="72.0" prefHeight="28.0" prefWidth="212.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </TextField>
+      <Button fx:id="btnDisplay" layoutX="441.0" layoutY="102.0" mnemonicParsing="false" prefHeight="28.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnScales" layoutX="441.0" layoutY="42.0" mnemonicParsing="false" prefHeight="28.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="14.0" />
+         </font>
+      </Button>
+      <Button fx:id="btnScanner" layoutX="441.0" layoutY="72.0" mnemonicParsing="false" prefHeight="28.0" prefWidth="129.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%btn.config">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <ToggleSwitch fx:id="showTicketLines" layoutX="188.0" layoutY="137.0" prefWidth="32.0" />
+      <ToggleSwitch fx:id="showProductImage" layoutX="188.0" layoutY="167.0" prefWidth="32.0" />
+      <Label fx:id="lblShowLines" contentDisplay="RIGHT" layoutX="12.0" layoutY="132.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.showTicketLines" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblShowProduct" contentDisplay="RIGHT" layoutX="12.0" layoutY="162.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.showProductImage" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblShowScreen" layoutX="12.0" layoutY="192.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.showScreen">
+         <font>
+            <Font name="Tahoma" size="14.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="screenId" layoutX="188.0" layoutY="194.0" maxHeight="22.0" minHeight="22.0" prefHeight="22.0" prefWidth="66.0" />
+      <Label fx:id="lblSlideShow" contentDisplay="RIGHT" layoutX="12.0" layoutY="224.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.runSlideShow" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <Label fx:id="lblSlideShowPath" contentDisplay="RIGHT" layoutX="12.0" layoutY="254.0" prefHeight="25.0" prefWidth="154.0" text="%lbl.slideShowPath" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <ToggleSwitch fx:id="enableSlideShow" layoutX="188.0" layoutY="229.0" prefWidth="32.0" />
+      <TextField fx:id="txtSlideShowPath" layoutX="188.0" layoutY="254.0" prefHeight="25.0" prefWidth="327.0">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font></TextField>
+      <Label fx:id="lblDisplayTime" alignment="CENTER_RIGHT" layoutX="218.0" layoutY="224.0" prefHeight="25.0" prefWidth="129.0" text="%lbl.slideDuration">
+         <font>
+            <Font name="Tahoma" size="14.0" />
+         </font>
+      </Label>
+      <Spinner fx:id="displayDuration" layoutX="352.0" layoutY="226.0" maxHeight="22.0" minHeight="22.0" prefHeight="22.0" prefWidth="72.0" />
+      <Button fx:id="btnPath" layoutX="523.0" layoutY="254.0" mnemonicParsing="false" onAction="#selectSlideShowPath" prefHeight="25.0" prefWidth="48.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" />
+      <Button fx:id="btnIdentify" layoutX="280.0" layoutY="192.0" mnemonicParsing="false" onAction="#identifyScreen" prefHeight="28.0" prefWidth="174.0" style="-fx-border-radius: 10; -fx-background-radius: 55;" text="%lbl.identifyScreens">
+         <font>
+            <Font name="Tahoma Bold" size="15.0" />
+         </font>
+      </Button>
+      <Label fx:id="lblRandomization" contentDisplay="RIGHT" layoutX="439.0" layoutY="224.0" prefHeight="25.0" prefWidth="140.0" text="%lbl.randomizeImages" textAlignment="RIGHT">
+         <font>
+            <Font name="Tahoma" size="15.0" />
+         </font>
+      </Label>
+      <ToggleSwitch fx:id="randomizeImages" layoutX="587.0" layoutY="229.0" prefWidth="32.0" />
+   </children>
+</AnchorPane>
